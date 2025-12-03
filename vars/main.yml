@@ -1,0 +1,3 @@
+---
+nginx_user: "nginx"
+lighthouse_vcs: "https://github.com/VKCOM/lighthouse.git"
